@@ -1,0 +1,55 @@
+{
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "mcp__ring__oura_connection_status",
+      "mcp__ring__oura_list_daily_readiness",
+      "mcp__ring__oura_list_daily_sleep",
+      "mcp__ring__oura_list_sleep",
+      "mcp__ring__oura_list_daily_activity",
+      "mcp__ring__oura_list_workouts",
+      "mcp__ring__oura_list_daily_spo2",
+      "mcp__ring__oura_list_tags",
+      "mcp__ring__oura_list_sessions",
+      "Bash(date +%F)",
+      "Bash(node --version)",
+      "Bash(npx -y oura-mcp-unofficial@0.8.0 doctor --json)",
+      "Bash(lsof -nP -iTCP:3000 -sTCP:LISTEN)",
+      "Edit(/notes/**)"
+    ],
+    "ask": [
+      "mcp__ring__oura_revoke_access"
+    ],
+    "deny": [
+      "mcp__ring__oura_list_heartrate",
+      "mcp__ring__oura_get_personal_info",
+      "mcp__ring__oura_daily_summary",
+      "mcp__ring__oura_weekly_summary",
+      "mcp__ring__oura_wellness_context",
+      "mcp__ring__oura_onboarding",
+      "mcp__ring__oura_profile_get",
+      "mcp__ring__oura_profile_update",
+      "mcp__ring__oura_quickstart",
+      "mcp__ring__oura_agent_manifest",
+      "mcp__ring__oura_get_auth_url",
+      "mcp__ring__oura_exchange_code",
+      "mcp__ring__oura_demo",
+      "mcp__ring__oura_data_inventory",
+      "mcp__ring__oura_capabilities",
+      "mcp__ring__oura_cache_status",
+      "mcp__ring__oura_privacy_audit",
+      "ReadMcpResourceTool",
+      "ListMcpResourcesTool",
+      "mcp__terminal",
+      "SendFeedback",
+      "Bash(sudo *)",
+      "Bash(npx -y oura-mcp-unofficial@0.8.0 setup*)",
+      "Bash(npx -y oura-mcp-unofficial@0.8.0 auth*)",
+      "Bash(npx -y oura-mcp-unofficial@0.8.0 onboarding*)",
+      "Bash(npx -y oura-mcp-unofficial@0.8.0 call*)",
+      "Read(~/.oura-mcp/**)",
+      "Read(~/.delx-wellness/**)"
+    ]
+  }
+}

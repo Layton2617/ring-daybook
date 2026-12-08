@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ring": {
+      "command": "npx",
+      "args": ["-y", "oura-mcp-unofficial@0.8.0"],
+      "env": { "OURA_PRIVACY_MODE": "summary" }
+    }
+  }
+}
