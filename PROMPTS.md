@@ -1,5 +1,3 @@
-English | [简体中文](PROMPTS.zh-CN.md)
-
 # Prompt library
 
 Everything ring-daybook can do with your Oura Ring data, with the exact words to say. Open this folder in Claude, copy a phrase, press Return. Nothing here has to be memorised: say `menu` at any time and answer with a number.

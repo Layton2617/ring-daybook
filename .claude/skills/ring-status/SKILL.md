@@ -1,6 +1,6 @@
 ---
 name: ring-status
-description: Checks your Oura Ring connection and prints a paste-safe status block, with which data types work or are not turned on and how to renew. Use for "check connection", "status", "it stopped working", "检查连接", "状态", "用不了了".
+description: Checks your Oura Ring connection and prints a paste-safe status block, with which data types work or are not turned on and how to renew. Use for "check connection", "status", "it stopped working".
 ---
 
 # /ring-status
@@ -42,25 +42,12 @@ problem: <none | the "What you see" entry from Failures>   (a new ring with acti
 The block above is safe to paste into a GitHub issue: no secrets, no ring values.
 ```
 
-```
-**正常：** <有记录的数据类型>
-**这 3 天没有记录：** <数据类型>（<原因，取自 Failures 对应的那一行；训练、冥想与呼吸练习：这几天没有记录；标签：这几天没有记录，或者是在现在的 Oura app 里添加的，这个工具可能读不到>）
-**还没有开启：** 标签、冥想与呼吸练习。这是可选的额外功能，你的 Oura 应用不一定能用；需要的话跟我要开启步骤。
-**连接里不包含：** <数据类型>。续期时把每一项都勾上就能补上。
-**这个工具读不到：** <data-source.md 里 Not supported 列出的内容，用平常的话说>
-**解决办法：** <Failures 里的 fix>
-**一切正常。**
-**续期**（大约每月一次，或提示过期时）：把下面这条命令粘贴到终端，再在浏览器里点“允许”。
-<the Re-authorize command in a copy block>
-上面这段状态信息可以放心贴到 GitHub issue 里：没有密钥，也没有戒指数值。
-```
-
 - "To fix" and "Everything works" exclude each other. Everything works means: a token that is not expired, the five default scopes, and at least one record.
 - The renew command is Extra scopes instead of Re-authorize when `tag` or `session` is among the granted scopes: a plain Re-authorize would switch them off again. Say so in half a sentence.
-- Never connected (the Failures row for missing application details): the fix is `say "connect my ring"` / `说“连接戒指”`, and the renew lines are left out. When the fix is itself the renew command, show the command once.
+- Never connected (the Failures row for missing application details): the fix is `say "connect my ring"`, and the renew lines are left out. When the fix is itself the renew command, show the command once.
 - They ask for the steps to turn tags and sessions on: the four steps of the enable path from data-source.md, each command in its own copy block exactly as written there.
-- Last line when everything works: `Next: say "good morning" for last night beside your baseline.` / `接下来可以说“早安”：昨晚的数据和你的个人基线。` With a fix pending there is no next-step line.
-- Demo mode does not change this item: it checks the real connection, and the reply starts without the demo line because nothing in it is made up. If the demo is on, add `The demo is still on; this is your real connection.` / `演示还开着；上面是你真实的连接状态。`
+- Last line when everything works: `Next: say "good morning" for last night beside your baseline.` With a fix pending there is no next-step line.
+- Demo mode does not change this item: it checks the real connection, and the reply starts without the demo line because nothing in it is made up. If the demo is on, add `The demo is still on; this is your real connection.`
 
 Never:
 

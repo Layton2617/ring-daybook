@@ -1,6 +1,6 @@
 ---
 name: ring-tags
-description: Your Oura tags of the last N days (default 14), each beside that day's activity and the next morning's sleep and readiness. An optional extra, off until turned on. Use for "my tags", "tags", "我的标签", "标签".
+description: Your Oura tags of the last N days (default 14), each beside that day's activity and the next morning's sleep and readiness. An optional extra, off until turned on. Use for "my tags", "tags".
 argument-hint: "[number of days]"
 ---
 
@@ -23,10 +23,10 @@ In demo mode it is: skip this. Otherwise call Connection and read the granted da
 1. Tags for T-N+1..T.
 2. Only if there are any: Activity, Sleep score, Sleep periods and Readiness from the oldest tag's day to T.
 
-A tag on day X sits beside the activity of day X and the sleep and readiness of the morning of X+1. A tag made today has today's activity so far, marked `so far` / `到目前为止`, and `—` for the next morning.
+A tag on day X sits beside the activity of day X and the sleep and readiness of the morning of X+1. A tag made today has today's activity so far, marked `so far`, and `—` for the next morning.
 
 - A tag is shown as written: the text in quotes, then the tags picked. Codes are not interpreted or translated.
-- Rows newest first. More than 14 tags: the newest 14, then `and <k> earlier` / `另有更早的 <k> 条`.
+- Rows newest first. More than 14 tags: the newest 14, then `and <k> earlier`.
 
 ```
 **Tags · last <14> days** · <24 Nov–7 Dec>
@@ -39,24 +39,11 @@ Your tags as written in the Oura app, beside the ring's estimates for that day a
 Next: say "compare weekdays and weekends" for two sets of days side by side as medians.
 ```
 
-```
-**标签（tag）· 最近 <14> 天** · <11月24日–12月7日>
-你在 Oura app 里写下的标签，旁边是戒指对当天和第二天早上的估算值。只是并排放在一起。
-
-| 日期 | 标签 | 当天：活动分数 · 步数 | 第二天早上：睡眠分数 · 总睡眠 · 准备度 |
-|---|---|---|---|
-| <12月2日 周三> <21:40> | “<text>” <tags as written> | <v> · <v> | <v> · <v> · <v> |
-
-接下来可以说“对比工作日和周末”：把两组日子的中位数并排看。
-```
-
 ## When something is missing
 
 - Turned on, and no tags in the window:
   `Nothing recorded for tags in these <N> days. This tool reads Oura's older tag list, so tags made in the current Oura app may not appear here.`
-  `这 <N> 天里没有标签的记录。这个工具读的是 Oura 较早的那套标签，所以在现在的 Oura app 里添加的标签可能不会出现在这里。`
   `Next: say "show my notes" for the notes kept in this folder; the weekly review sets them beside your numbers.`
-  `接下来可以说“看看我的备注”：备注保存在这个文件夹里，周回顾会把它和你的数据并排放在一起。`
 - A day or a morning without a record: `—` in that cell.
 
 ## Never

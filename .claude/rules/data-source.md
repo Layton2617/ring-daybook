@@ -96,7 +96,7 @@ Call Connection. Use `node.version`, `ok`, `missing_env`, `token.exists`, `token
 They need two more scopes, `tag` and `session`, which Connect and Re-authorize never request. Whether Oura grants them is not confirmed, so always word it as "may not be available for your Oura application". The connect flow does not include this. The enable path, given when the person asks for tags or sessions:
 
 1. At https://developer.ouraring.com open your application, tick `tag` and `session`, and save.
-2. Paste the Extra scopes command into a terminal and click Allow in the browser. If the terminal then prints a `Scope:` line, it should name `tag` and `session`. Then come back here and say "my tags" or "meditation sessions" again (“我的标签” / “冥想与呼吸”).
+2. Paste the Extra scopes command into a terminal and click Allow in the browser. If the terminal then prints a `Scope:` line, it should name `tag` and `session`. Then come back here and say "my tags" or "meditation sessions" again.
 3. If the browser shows Oura's own "Something went wrong" page instead: press Control+C in the terminal and run the plain Re-authorize command. Nothing is lost and everything else keeps working.
 4. From then on every re-authorization must be the Extra scopes command; a plain Re-authorize (or Connect) drops tags and sessions again.
 
@@ -164,5 +164,5 @@ These are all the commands this folder uses. Type them exactly as written: the f
 1. `.mcp.json`: replace the body of the `ring` entry; keep the key so the `mcp__ring__` prefix survives.
 2. This file: rewrite every section for the new server; keep the capability names. A capability the new server lacks moves to Not supported.
 3. `.claude/settings.json`: replace the tool names in `allow`, `ask` and `deny`, the Check command, and the denied connector commands.
-4. README.md, README.zh-CN.md, PROMPTS.md, PROMPTS.zh-CN.md, PRIVACY.md: the connector's name, the commands, the terminal prompts in the install steps, the scope lists, "what is read", "what it cannot do" and the `~/.oura-mcp` removal step. `.claude/skills/ring-connect/connect.md`: the Scopes row. `.claude/rules/review-method.md` and the skills: only if windows, day semantics or the not-supported list changed.
+4. README.md, PROMPTS.md, PRIVACY.md: the connector's name, the commands, the terminal prompts in the install steps, the scope lists, "what is read", "what it cannot do" and the `~/.oura-mcp` removal step. `.claude/skills/ring-connect/connect.md`: the Scopes row. `.claude/rules/review-method.md` and the skills: only if windows, day semantics or the not-supported list changed.
 5. Against a real ring run: check connection, a morning review, a weekly review, one night in full, one activity day in full. `grep -rn "oura_\|oura-mcp" .` should hit only the three seam files and the client-facing commands in the files of step 4.

@@ -1,6 +1,6 @@
 ---
 name: ring-heart
-description: Heart rate and HRV during sleep from your Oura Ring, night by night beside your own baseline (default 14 nights). Daytime heart rate cannot be read. Use for "sleeping heart rate", "heart rate", "HRV", "睡眠心率", "心率", "心率变异性".
+description: Heart rate and HRV during sleep from your Oura Ring, night by night beside your own baseline (default 14 nights). Daytime heart rate cannot be read. Use for "sleeping heart rate", "heart rate", "HRV".
 argument-hint: "[number of nights | date]"
 ---
 
@@ -40,28 +40,10 @@ These <N> nights: lowest heart rate <med> bpm (<lo>–<hi>, n=<n>) · average HR
 Next: say "blood oxygen" for your nightly average beside your own baseline.
 ```
 
-```
-**睡眠心率与 HRV · 最近 <14> 晚** · <11月24日–12月7日>
-戒指在你睡着时的估算值。这个工具读不到白天的心率。
-
-**昨晚** · 个人基线（baseline）<11月23日–12月6日>，<n> 晚
-- 最低心率（lowest heart rate）<v> 次/分 · 个人基线 <med>（<lo>–<hi>）
-- 平均心率变异性（HRV）<v> ms · 个人基线 <med>（<lo>–<hi>）
-- 平均心率 <v> 次/分 · 只有这一晚的数值
-- 今天准备度（readiness）里的两项，都是 1–100 的分数：静息心率 <v> · 心率变异性平衡 <v>
-
-| 起床日 | 最低心率 | 平均心率变异性 |
-|---|---|---|
-| <12月7日 周一> | <v> 次/分 | <v> ms |
-
-这 <N> 晚：最低心率 <med> 次/分（<lo>–<hi>，n=<n>）· 平均心率变异性 <med> ms（<lo>–<hi>，n=<n>）
-接下来可以说“血氧”：每晚的平均值和你的个人基线。
-```
-
 ## When something is missing
 
-- Last night has no record but earlier nights do: in place of the first block, the "last night is not here yet" sentence with `sleeping heart rate` / `睡眠心率`; the table follows with that night as `—`.
-- A date with no record: `The ring has no night on record for <Thu 3 Dec>.` / `戒指没有 <12月3日 周四> 这一晚的记录。`
+- Last night has no record but earlier nights do: in place of the first block, the "last night is not here yet" sentence with `sleeping heart rate`; the table follows with that night as `—`.
+- A date with no record: `The ring has no night on record for <Thu 3 Dec>.`
 - Fewer than 5 baseline nights, a new ring, or no records at all: as review-method.md says.
 - The person notices a figure differs from the Oura app: data-source.md, Days, explains it.
 

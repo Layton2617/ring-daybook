@@ -1,8 +1,6 @@
-English | [简体中文](README.zh-CN.md)
+# ring-daybook: Oura Ring reviews in Claude Code (unofficial)
 
-# ring-daybook: for Oura Ring owners (unofficial)
-
-A folder you open in Claude to look at your own Oura Ring data: a short morning review, weekly and monthly reviews, a plan for the day, and plain answers about sleep, readiness, activity, workouts, heart rate during sleep and blood oxygen, each next to your own recent numbers, with at most one small habit suggestion. It is a general wellness tool. It is not a medical device, it does not diagnose or interpret symptoms, and it is not made by, affiliated with or endorsed by Oura. It is free, runs on macOS, and you set it up yourself.
+A folder you open in Claude Code to look at your own Oura Ring data: a short morning review, weekly and monthly reviews, a plan for the day, and plain answers about sleep, readiness, activity, workouts, heart rate and HRV during sleep, and blood oxygen, each next to your own recent numbers, with at most one small habit suggestion. It comes as 20 ready-made Claude skills and reads your data through a community MCP server. It is a general wellness tool. It is not a medical device, it does not diagnose or interpret symptoms, and it is not made by, affiliated with or endorsed by Oura. It is free, runs on macOS, and you set it up yourself.
 
 **What to say: [PROMPTS.md](PROMPTS.md).** Ready-to-copy phrases for everything it can do, so you never have to think about what to ask. Or just say `menu` and answer with a number.
 
@@ -108,7 +106,7 @@ For everything else say `menu`: Claude lists twenty numbered items, and you answ
 | `try it` | The demo on made-up data |
 | `connect my ring` | Setup, or repair of a broken connection |
 
-Chinese works the same (`菜单`, `早安`, `今天怎么安排`, `周回顾`, `月回顾`, `睡眠详情`, `检查连接`, `试用`, `连接戒指`). Typing `/` and then `ring` lists the same items as commands. Entries in that list marked (MCP) come from the connector, not from this folder: ignore them.
+You can write in another language too, and Claude replies in it. Typing `/` and then `ring` lists the same items as commands. Entries in that list marked (MCP) come from the connector, not from this folder: ignore them.
 
 If you mention something worth remembering (travel, a late dinner, a hard training day), Claude keeps a dated one-line note in `notes/` and puts it beside that day in the weekly and monthly reviews. It does not write down anything about your health conditions, medication or symptoms.
 
