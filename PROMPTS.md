@@ -617,7 +617,7 @@ compare days with the tag "late meal" against days without
 ```
 
 - **Reads:** sleep score, total sleep, sleep efficiency, HRV, lowest heart rate, readiness, activity score and steps for both sets of days (name the metrics you want and it shows only those); your notes, or your tags.
-- **Needs:** the standard connection and at least four days with data on each side; with fewer it says "not enough to compare". Comparing by note needs notes (item 19); comparing by tag needs item 15.
+- **Needs:** the standard connection and at least four days with data on each side; with fewer it says "not enough to compare". Comparing by note needs notes (item 19) and leaves out the days before you started using this tool; comparing by tag needs item 15.
 - **Will not:** say or imply that one thing caused another. It sets the numbers side by side and stops there.
 
 ### 19. Notes and goal

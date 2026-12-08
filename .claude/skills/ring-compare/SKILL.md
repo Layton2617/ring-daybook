@@ -15,22 +15,24 @@ Windows, moved or held, arithmetic, formats, fixed sentences and demo mode are i
 | Two periods ("November and October", "the last 14 days and the 14 before") | the newer period | the older period | as given, at most 31 days a side |
 | Before and after a date D | D..D+13 | D-14..D-1 | 14 days a side, or the number they give up to 30 |
 | Weekdays and weekends | Saturdays and Sundays | Mondays to Fridays | the last 28 days, or the number they give up to 60 |
-| Days with a note or tag | the days that have it | every other day of the window | the last 28 days, or the number they give up to 60 |
+| Days with a note | the days that have it | every other day of the window | the last 28 days, or the number they give up to 60, but never before `since` in the profile |
+| Days with a tag | the days that have it | every other day of the window | the last 28 days, or the number they give up to 60 |
 
 - Every side ends at T-1 at the latest: a period that reaches today is cut there. Periods are said back as dates in the title. A longer request: the newest part that fits, and say so.
 - Sleep and readiness belong to the morning they are dated: a weekend night is one that ended on a Saturday or Sunday. For a note or tag on day X, activity is day X and sleep and readiness are the next morning (X+1); every side-B day is paired the same way, so fetch through T.
+- The note window starts on the later of its first day and `since`: before `since` no notes were kept, so a day without one says nothing. Title, both sides and every n use the window cut this way. Tags come from Oura and are never cut by `since`.
 - Note: the `note` lines in `notes/notes.md` whose text contains the words given, case ignored. Tag: first Connection; `tag` not granted means the not-turned-on sentence and stop; otherwise Tags over the window, matching the text or tag as written. Neither named: ask `Which note or tag? For example "compare days with late dinner".` and stop.
 - A date or period is named by its dates only. A reason the person gives that Notes would not store (an illness, a medication, a supplement) is not repeated and not written down.
 - Rows: the eight below. If the person names metrics, only those; also available are bedtime, temperature deviation, active calories, distance (Sleep periods, Readiness, Activity) and blood oxygen (Blood oxygen).
 - Fetch Sleep score, Sleep periods, Readiness and Activity over both sides, only the capabilities the rows need: at most 8 calls, plus Connection and Tags for a tag.
 - Each row: median and n of each side. Last cell: Moved or held, A against B. For two periods and for before and after the words are `moved` / `held`. For weekdays and weekends and for days with and without, where nothing moved in time, they are `differs +<x>` / `differs −<x>` / `about the same`. A metric with no size: both medians, no word.
 
-Reply in exactly this shape. The third line is only for the two forms it names.
+Reply in exactly this shape. The third line is only for weekdays and weekends and for a note or tag; its last sentence is only for a note window that `since` cut short.
 
 ```
 **Compare · <weekends> against <weekdays> · <9 Nov–6 Dec>**
 Ring estimates as medians; n = days with data. The numbers sit side by side; nothing here shows that one thing caused another.
-<Weekend nights are those that ended on a Saturday or Sunday. | Days with "<late dinner>": <18 Nov, 25 Nov, 2 Dec, 5 Dec>; sleep and readiness are the next morning's.>
+<Weekend nights are those that ended on a Saturday or Sunday. | Days with "<late dinner>": <18 Nov, 25 Nov, 2 Dec, 5 Dec>; sleep and readiness are the next morning's.>< Your notes start on <17 Nov>, so earlier days are left out.>
 
 | | <Weekends> | <Weekdays> | |
 |---|---|---|---|
@@ -48,7 +50,7 @@ Next: say "monthly review" for the last 30 days against the 30 before.
 
 - A side with fewer than 4 days in all: no table. `Not enough to compare: <days with "late dinner"> has <2> days, and each side needs at least 4.`
 - A side with fewer than 4 values for one metric: `not compared` in that row.
-- No note or tag matches: `No note or tag contains "<words>" in these <28> days.` Tags granted but empty: add the reason from the Tags Failures row.
+- No note or tag matches: `No note or tag contains "<words>" in these <28> days.`, with the number of days in the window actually used. Tags granted but empty: add the reason from the Tags Failures row.
 - New ring, or no records on either side: the new-ring sentence or the "nothing in the window" sentence.
 - Asked whether one thing causes the other ("does a late dinner hurt my sleep"): the table, then `These days sit side by side. The ring data cannot show that one caused the other.`
 - Demo mode: the same on the demo files; their notes and tags count.
